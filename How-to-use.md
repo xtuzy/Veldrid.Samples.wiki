@@ -1,4 +1,4 @@
-## Reference nuget
+# Reference nuget
 If you use Maui, i advice you reference my Veldrid.Maui.Control in your project, it contain librarys that you must reference :
 - [Veldrid.Maui](https://www.nuget.org/packages/Veldrid.Maui/)
 - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
@@ -6,7 +6,7 @@ If you use Maui, i advice you reference my Veldrid.Maui.Control in your project,
 
 you can create yourself view base on them, or use VeldridView of Veldrid.Maui.Control
 
-## How to use VeldridView 
+# How to use VeldridView 
 1. Add [`.UseVeldridView()`](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/MauiProgram.cs#L12) to your MauiProgram.cs
 
 2. Create a [Drawable](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/GettingStarted.cs#L9)
