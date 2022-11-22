@@ -4,8 +4,11 @@ If you use Maui, i advice you reference my Veldrid.Maui.Control in your project,
 - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
 - [Veldrid.Maui.Utilities](https://www.nuget.org/packages/Veldrid.Maui.Utilities/)
 
-you can create yourself view base on them, or use VeldridView of Veldrid.Maui.Control
+you can create yourself view base on them, or use VeldridView of Veldrid.Maui.Control.
 
+For convert shader, you can use [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/), but it is big (20m), maybe you need convert when build, not run.
+
+For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
 # How to use VeldridView 
 1. Add [`.UseVeldridView()`](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/MauiProgram.cs#L12) to your MauiProgram.cs
 
