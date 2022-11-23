@@ -1,5 +1,9 @@
 # What is it?
-It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui project. Veldrid not is a game engine, but you can create game engine base on it (very very hard, i don't advice). What you can do if you use Veldrid in Maui? You can do something that use GPU better than use CPU, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage)
+It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui project. 
+
+ *What you can do if you use Veldrid in Maui?*
+
+You can do simple something that use GPU better than use CPU, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage), or create [cool dynamic background](https://www.shadertoy.com/), or show a 3D model.
 
 # Suggest backend
 - iOS backend use Metal,
