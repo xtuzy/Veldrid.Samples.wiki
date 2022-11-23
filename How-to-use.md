@@ -1,5 +1,5 @@
 # Reference nuget
-If you use Maui, i advice you reference my Veldrid.Maui.Control in your project, it contain librarys that you must reference :
+If you use Maui, i advice you reference my [Veldrid.Maui.Controls](https://www.nuget.org/packages/Veldrid.Maui.Controls/) in your project, it contain librarys that you must reference :
 - [Veldrid.Maui](https://www.nuget.org/packages/Veldrid.Maui/)
 - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
 - [Veldrid.Maui.Utilities](https://www.nuget.org/packages/Veldrid.Maui.Utilities/)
