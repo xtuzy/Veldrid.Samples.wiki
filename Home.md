@@ -13,7 +13,7 @@ We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use 
 - [ShaderConductor](https://github.com/microsoft/ShaderConductor), [naga](https://github.com/gfx-rs/naga)
 - ......
 
-[Official Veldrid](https://github.com/mellinoe/veldrid-spirv) use [shaderc](https://github.com/google/shaderc) convert glsl to spirv, then use spirv-cross to convert spirv to other language.
+[Official Veldrid](https://github.com/mellinoe/veldrid-spirv) use [shaderc](https://github.com/google/shaderc) convert glsl to spirv, then use spirv-cross to convert spirv to other language. You can create your tool chain according to these opensource library.
 
 
 # Load model
