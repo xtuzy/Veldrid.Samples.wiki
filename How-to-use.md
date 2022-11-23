@@ -4,7 +4,7 @@ If you use Maui, i advice you reference my [Veldrid.Maui.Controls](https://www.n
 - [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
 - [Veldrid.Maui.Utilities](https://www.nuget.org/packages/Veldrid.Maui.Utilities/)
 
-you can create yourself view base on them, or use VeldridView of Veldrid.Maui.Control.
+you can create your view base on them, or use VeldridView of Veldrid.Maui.Control.
 
 For convert shader, you can use [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/), but it is big (20m), maybe you need convert when build, not run.
 
