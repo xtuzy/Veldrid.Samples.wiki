@@ -1,4 +1,4 @@
-# Component 
+# Components 
 
   - [SharpText](https://github.com/drjaydenm/SharpText) draw text
   - [SharpGLTF](https://github.com/vpenades/SharpGLTF) read gltf model
