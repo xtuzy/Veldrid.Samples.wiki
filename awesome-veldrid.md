@@ -1,1 +1,0 @@
-- [SharpText](https://github.com/drjaydenm/SharpText)
