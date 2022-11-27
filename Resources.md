@@ -9,6 +9,7 @@
   - [yak2d](https://github.com/AlzPatz/yak2d) 2d game engine 
   - [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) game
   - [YALCT ](https://github.com/voidtuxic/YALCT) like shadertoy
+  - [nexscenegraph](https://github.com/seanspicer/nexscenegraph/tree/develop)
 
 # Learn OpenGL from project
 
