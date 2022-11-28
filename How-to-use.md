@@ -18,5 +18,8 @@ For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet
 
 Notice: i advice use a Grid as a container of VeldridView, set size of this Grid, not set size of VeldridView directly.
 
-# How to create [Drawable](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/GettingStarted.cs#L9)
-VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/graphicsview?view=net-maui-7.0), but type is BaseGpuDrawable, it provide GraphicsDevice, ResourceFactory, MainSwapchain, you can learn how to use them from [veldrid doc](https://veldrid.dev/)
+# How to use Veldrid in [Drawable](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/GettingStarted.cs#L9)
+VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/graphicsview?view=net-maui-7.0), but type is BaseGpuDrawable, it provide GraphicsDevice, ResourceFactory, MainSwapchain.
+- If you have GPU programming experience, you can learn what are they and how to use they from [veldrid doc](https://veldrid.dev/).
+- If you haven't GPU programming experience, first see [learnopengl](https://learnopengl.com/), then see how to realize in veldrid:
+  - [Hello-triangle](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-triangle)
