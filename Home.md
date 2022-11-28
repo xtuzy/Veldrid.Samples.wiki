@@ -21,7 +21,7 @@ We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use 
 [Official Veldrid](https://github.com/mellinoe/veldrid-spirv) use [shaderc](https://github.com/google/shaderc) convert glsl to spirv, then use spirv-cross to convert spirv to other language. You can create your tool chain according to these opensource library.
 
 
-# Load model
+# Process model
 
 Official Veldrid use Assimp to load model, dotnet community have c# binding. 
 - Desktop have https://www.nuget.org/packages/AssimpNet/, 
