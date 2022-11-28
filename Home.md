@@ -3,7 +3,7 @@ It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui proje
 
  *What you can do if you use Veldrid in Maui?*
 
-Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so you can get consistent experience when operate GPU on different platform. You can use Veldrid do simple something that use GPU better than use CPU in Maui, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage), or create [cool dynamic background](https://www.shadertoy.com/), or show a 3D model.
+Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so you can get consistent experience when operate GPU on different platform. You can use Veldrid to do things that when use GPU better than use CPU in Maui, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage), or create [cool dynamic background](https://www.shadertoy.com/), or show a 3D model.
 
 # Suggest backend
 - iOS backend use Metal,
