@@ -24,5 +24,5 @@ Notice: i advice use a Grid as a container of VeldridView, set size of this Grid
 VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/graphicsview?view=net-maui-7.0), but type is BaseGpuDrawable, it provide GraphicsDevice, ResourceFactory, MainSwapchain.
 - If you have GPU programming experience, you can learn what are they and how to use they from [veldrid doc](https://veldrid.dev/).
 - If you haven't GPU programming experience, first see [learnopengl](https://learnopengl.com/), then see how to realize in veldrid:
-  - [Hello-triangle](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-triangle)
+  - [Hello-Triangle](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-triangle)
   - [Hello-Shaders](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-Shaders)
