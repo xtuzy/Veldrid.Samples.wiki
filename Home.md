@@ -10,7 +10,7 @@ You can do simple something that use GPU better than use CPU, such as you can cr
 - Android backend use Vulkan, 
 - Windows use D3D11.
 
-# Deal with Shader
+# Process Shader
 
 We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use hlsl, Vulkan use spirv but it is unreadable. We want write shader only use one language, then convert it to others. We can find some solution:
 - convert others to spirv: [glsl&hlsl to spirv](https://github.com/KhronosGroup/glslang), [hlsl to spirv](https://github.com/Microsoft/DirectXShaderCompiler). 
