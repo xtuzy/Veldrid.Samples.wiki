@@ -24,6 +24,9 @@ We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use 
 # Process model
 
 Official Veldrid use Assimp to load model, dotnet community have c# binding. 
-- Desktop have https://www.nuget.org/packages/AssimpNet/, 
-- Mobile have
-https://www.nuget.org/packages/AssimpNet.Mobile/5.0.4-rc4
+- Desktop have [AssimpNet](https://www.nuget.org/packages/AssimpNet/), 
+- Mobile have [AssimpNet.Mobile](https://www.nuget.org/packages/AssimpNet.Mobile/5.0.4-rc4)
+
+[glTF](https://github.com/KhronosGroup/glTF) model you can use:
+- [glTF-CSharp-Loader](https://github.com/KhronosGroup/glTF-CSharp-Loader)
+- [SharpGLTF](https://github.com/vpenades/SharpGLTF)
