@@ -26,3 +26,16 @@ VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en
 - If you haven't GPU programming experience, first see [learnopengl](https://learnopengl.com/), then see how to realize in veldrid:
   - [Hello-Triangle](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-triangle)
   - [Hello-Shaders](https://github.com/xtuzy/Veldrid.Samples/wiki/Hello-Shaders)
+
+# How to process image/model asset in project?
+First, i advice you create net6.0 project to set assets in a folder, then you can set them as EmbeddedResource:
+
+```
+  <ItemGroup>
+    <EmbeddedResource Include="TexturedCube\Assets\**">
+    </EmbeddedResource>
+  </ItemGroup>
+```
+you can use [BaseGpuDrawableExtension](https://github.com/xtuzy/Veldrid.Samples/blob/master/Veldrid.Maui.Samples/Veldrid.Maui.Samples.Core/TexturedCube/BaseGpuDrawableExtension.cs) to read them.
+
+Official veldrid 
