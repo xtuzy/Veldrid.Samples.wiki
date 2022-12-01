@@ -1,15 +1,17 @@
 # What is it?
-It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui project. 
+It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui,macOS,WPF project. 
 
  *What you can do if you use Veldrid in Maui?*
 
 Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so you can get consistent experience when operate GPU on different platform. You can use Veldrid to do things that when use GPU better than use CPU in Maui, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage), or create [cool dynamic background](https://www.shadertoy.com/), or show a 3D model.
 
-# Supported backend
+# Supported backend in Maui
 - iOS backend use Metal,
-- Android backend use Vulkan, 
+- Maccatalyst backend use Metal,
+- Android backend use Vulkan/opengles, 
 - Windows use D3D11.
 
+ Notice: samples not run on Maccatalyst, because samples use Veldrid.SPIRV and Assimp.Net, they not support Maccatalyst.
 # Process Shader
 
 We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use hlsl, Vulkan use spirv but it is unreadable. We want write shader only use one language, then convert it to others. We can find some solution:
