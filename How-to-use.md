@@ -30,12 +30,12 @@ VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en
 # How to process image/model asset in project
 - Preprocess
 
-First, Preprocess these assets, we know mobil performance is low than desktop usually, so preprocess is necessary.
+First, Preprocess these assets, we know mobile performance is low than desktop usually, so preprocess is necessary.
 Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model. It use ImageSharp to preprocess image to mipmap, use Assimp process model.
 
 - Store
 
-I advice you create net6.0 project to set assets(have preprocessed) in a folder, you can set these assets as EmbeddedResource:
+I advice you create net6.0 project to store assets(have preprocessed) in a folder, you can set these assets as EmbeddedResource:
 
 ```
   <ItemGroup>
@@ -47,4 +47,4 @@ you can use [BaseGpuDrawableExtension](https://github.com/xtuzy/Veldrid.Samples/
 
 - Read
 
-We need deserialize assets(have preprocessed) to get texture and model data, veldrid supply [AssetPrimitives](https://github.com/xtuzy/Veldrid.Samples/tree/master/Veldrid.Maui.Samples/Veldrid.Maui.Controls/AssetPrimitives). you can see [sample](https://github.com/xtuzy/Veldrid.Samples/blob/master/Veldrid.Maui.Samples/Veldrid.Maui.Samples.Core/Instancing/InstancingApplication.cs).
+We need deserialize assets(have preprocessed) to get texture and model data, veldrid supply [AssetPrimitives](https://github.com/xtuzy/Veldrid.Samples/tree/master/Veldrid.Maui.Samples/Veldrid.Maui.Controls/AssetPrimitives). you can see [sample](https://github.com/xtuzy/Veldrid.Samples/blob/master/Veldrid.Maui.Samples/Veldrid.Maui.Samples.Core/Instancing/InstancingApplication.cs) how to read they.
