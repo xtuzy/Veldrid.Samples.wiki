@@ -31,7 +31,7 @@ VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en
 - Preprocess
 
 First, Preprocess these assets, we know mobil performance is low than desktop usually, so preprocess is necessary.
-Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model.
+Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model. It use ImageSharp to preprocess image to mipmap, use Assimp process model.
 
 - Store
 
