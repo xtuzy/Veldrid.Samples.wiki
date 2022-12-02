@@ -30,8 +30,8 @@ VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en
 # How to process image/model asset in project
 - Preprocess
 
-First, Preprocess these assets, we know mobile performance is low than desktop usually, so preprocess is necessary.
-Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model. It use ImageSharp to preprocess image to mipmap, use Assimp process model.
+Considering the low performance when run process raw image/model, we usually need preprocess image to mipmap and preprocess model to mesh....
+Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model. It use ImageSharp to preprocess image to mipmap, use Assimp preprocess model.
 
 - Store
 
