@@ -1,14 +1,18 @@
 # Reference nuget
-If you use Maui, i advice you reference my [Veldrid.Maui.Controls](https://www.nuget.org/packages/Veldrid.Maui.Controls/) in your project, it contain librarys that you must reference :
-- [Veldrid.Maui](https://www.nuget.org/packages/Veldrid.Maui/)
-- [Veldrid.Maui.NativeLibraryLoader](https://www.nuget.org/packages/Veldrid.Maui.NativeLibraryLoader/)
-- [Veldrid.Maui.Utilities](https://www.nuget.org/packages/Veldrid.Maui.Utilities/)
+If you use Maui, i advice you reference my [Veldrid.Maui.Controls 4.9.0-beta4](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference :
+- [Veldrid 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid)
+- [NativeLibraryLoader 1.0.13](https://github.com/xtuzy/nativelibraryloader/pkgs/nuget/NativeLibraryLoader)
+- [Veldrid.Utilities 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid.Utilities)
 
-**Note**: because Official Veldrid update slow, so i upload they use my nuget, that is ugly, because you can't directly use other library that referenced Veldrid, i want find a simple and free nuget server, but fail, if you know, please tell me.
+These packages at my Github Packages, so you need add source for install they in Command Line:
+```
+dotnet nuget add source --username USERNAME  --password GITHUB_TOKEN --store-password-in-clear-text --name github "https://nuget.pkg.github.com/xtuzy/index.json"
+```
+The detail of installing packages in Github Packages see [working-with-the-nuget-registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#authenticating-with-github_token-in-github-actions).
 
-you can create your view base on them, or use VeldridView of Veldrid.Maui.Control.
+**Note**: These packages have some change compare with [Official Veldrid](https://github.com/mellinoe/veldrid), but use same packages name as [Official Veldrid packages](https://www.nuget.org/packages/Veldrid/4.9.0-beta2#dependencies-body-tab), for cover Official Veldrid packages, my packages latest version number is bigger than Official Veldrid packages. So, try use latest Veldrid.Maui.Controls.
 
-For convert shader, you can use [Veldrid.Maui.SPIRV](https://www.nuget.org/packages/Veldrid.Maui.SPIRV/), but it is big (20m), maybe you need convert when build, not run.
+For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV), but it is big (20m), maybe you need convert when build, not run.
 
 For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
 # How to use VeldridView 
