@@ -12,7 +12,7 @@ The detail of installing packages in Github Packages see [working-with-the-nuget
 
 **Note**: These packages have some change compare with [Official Veldrid](https://github.com/mellinoe/veldrid), but use same packages name as [Official Veldrid packages](https://www.nuget.org/packages/Veldrid/4.9.0-beta2#dependencies-body-tab), for cover Official Veldrid packages, my packages latest version number is bigger than Official Veldrid packages. **So, you must use latest Veldrid.Maui.Controls to make sure you are using the correct package.**
 
-For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV), but it is big (20m), maybe you need convert when build, not run.
+For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV)(Official is 1.0.15), but it is big (20m), maybe you need convert when build, not run.
 
 For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
 # How to use VeldridView 
