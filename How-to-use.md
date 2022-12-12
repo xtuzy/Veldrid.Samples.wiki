@@ -1,7 +1,7 @@
 # Reference nuget
 I advice you reference my [Veldrid.Maui.Controls latest](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference :
-- [Veldrid 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid)(Official is 4.9.0-beta2)
-- [NativeLibraryLoader 1.0.13](https://github.com/xtuzy/nativelibraryloader/pkgs/nuget/NativeLibraryLoader)(Official is 1.0.12)
+- [Veldrid 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid) ([Source Code](https://github.com/xtuzy/veldrid.maui/tree/maui))(Official is 4.9.0-beta2)
+- [NativeLibraryLoader 1.0.13](https://github.com/xtuzy/nativelibraryloader/pkgs/nuget/NativeLibraryLoader) ([Source Code](https://github.com/xtuzy/nativelibraryloader/tree/maui))(Official is 1.0.12)
 - [Veldrid.Utilities 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid.Utilities)(Official is 4.9.0-beta2)
 
 These packages at my Github Packages, so you need add source for install they in Command Line:
