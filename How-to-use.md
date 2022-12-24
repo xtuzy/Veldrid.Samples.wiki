@@ -33,8 +33,8 @@ VeldridView.Drawable like [GraphicsView.Drawable](https://learn.microsoft.com/en
 # How to process image/model asset in project
 - Preprocess
 
-Considering the low performance when run process raw image/model, we usually need preprocess image to mipmap and preprocess model to mesh....
-Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image/model. It use ImageSharp to preprocess image to mipmap, use Assimp preprocess model.
+Considering the low performance when run process raw image, 
+Veldrid supply [AssetProcessor](https://github.com/mellinoe/veldrid-samples/tree/master/src/AssetProcessor) to preprocess image. It use ImageSharp to preprocess image to mipmap.
 
 - Store
 
@@ -50,4 +50,4 @@ you can use [BaseGpuDrawableExtension](https://github.com/xtuzy/Veldrid.Samples/
 
 - Read
 
-We need deserialize assets(have preprocessed) to get texture and model data, veldrid supply [AssetPrimitives](https://github.com/xtuzy/Veldrid.Samples/tree/master/Veldrid.Maui.Samples/Veldrid.Maui.Controls/AssetPrimitives). you can see [sample](https://github.com/xtuzy/Veldrid.Samples/blob/master/Veldrid.Maui.Samples/Veldrid.Maui.Samples.Core/Instancing/InstancingApplication.cs) how to read they.
+We need deserialize assets(have preprocessed) to get texture data, veldrid supply [AssetPrimitives](https://github.com/xtuzy/Veldrid.Samples/tree/master/Veldrid.Maui.Samples/Veldrid.Maui.Controls/AssetPrimitives). you can see [sample](https://github.com/xtuzy/Veldrid.Samples/blob/master/Veldrid.Maui.Samples/Veldrid.Maui.Samples.Core/Instancing/InstancingApplication.cs) how to read they.
