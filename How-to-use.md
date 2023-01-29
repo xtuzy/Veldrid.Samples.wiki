@@ -15,6 +15,9 @@ The detail of installing packages in Github Packages see [working-with-the-nuget
 For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV)(Official is 1.0.15), but it is big (20m), maybe you need convert when build, not run.
 
 For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
+
+For use Vulkan backend in iOS, you nedd reference [Vk](https://github.com/users/xtuzy/packages/nuget/package/Vk) and [Veldrid.VK.iOSNativeAsset](https://github.com/users/xtuzy/packages/nuget/package/Veldrid.VK.iOSNativeAsset)
+
 # How to use VeldridView 
 1. Add [`.UseVeldridView()`](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/MauiProgram.cs#L12) to your MauiProgram.cs
 
