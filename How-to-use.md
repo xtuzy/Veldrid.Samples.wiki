@@ -1,4 +1,5 @@
 # Reference nuget
+## Necessary nuget
 I advice you reference my [Veldrid.Maui.Controls latest](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference :
 - [Veldrid 4.9.0-beta4](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid) ([Source Code](https://github.com/xtuzy/veldrid.maui/tree/maui))(Official is 4.9.0-beta2)
 - [NativeLibraryLoader 1.0.13](https://github.com/xtuzy/nativelibraryloader/pkgs/nuget/NativeLibraryLoader) ([Source Code](https://github.com/xtuzy/nativelibraryloader/tree/maui))(Official is 1.0.12)
@@ -12,11 +13,12 @@ The detail of installing packages in Github Packages see [working-with-the-nuget
 
 **Note**: These packages have little change compare with [Official Veldrid](https://github.com/mellinoe/veldrid), but use same packages name as [Official Veldrid packages](https://www.nuget.org/packages/Veldrid/4.9.0-beta2#dependencies-body-tab), for cover Official Veldrid packages, my packages latest version number is bigger than Official Veldrid packages. **So, you must use latest Veldrid.Maui.Controls to make sure you are using the correct package.**
 
-For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV)(Official is 1.0.15), but it is big (20m), maybe you need convert when build, not run.
+## Additional nuget
+- For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV)(Official is 1.0.15), but it is big (20m), maybe you need convert when build, not run.
 
-For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
+- For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
 
-For use Vulkan backend in iOS, you nedd reference [Vk](https://github.com/users/xtuzy/packages/nuget/package/Vk) and [Veldrid.VK.iOSNativeAsset](https://github.com/users/xtuzy/packages/nuget/package/Veldrid.VK.iOSNativeAsset)
+- For use Vulkan backend in iOS, you need reference [Vk](https://github.com/users/xtuzy/packages/nuget/package/Vk) and [Veldrid.VK.iOSNativeAsset](https://github.com/users/xtuzy/packages/nuget/package/Veldrid.VK.iOSNativeAsset)
 
 # How to use VeldridView 
 1. Add [`.UseVeldridView()`](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/MauiProgram.cs#L12) to your MauiProgram.cs
