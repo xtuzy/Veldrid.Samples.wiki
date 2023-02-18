@@ -6,8 +6,8 @@ It provide samples show how to use [Veldrid](https://veldrid.dev/) in Maui,macOS
 Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so you can get consistent experience when operate GPU on different platform. You can use Veldrid to do things that when use GPU better than use CPU in Maui, such as you can create a library like [android-gpuimage](https://github.com/cats-oss/android-gpuimage), or create [cool dynamic background](https://www.shadertoy.com/), or show a 3D model.
 
 # Supported backend in Maui
-- iOS backend use Metal/OpenGLES/Vulkan, **Vulkan is better**
-- Maccatalyst backend use Vulkan,
+- iOS backend use Metal(bug)/OpenGLES(bug)/Vulkan, **Vulkan is better**
+- Maccatalyst backend ,
 - Android backend use Vulkan/OpenGLES, 
 - Windows use D3D11.
 
