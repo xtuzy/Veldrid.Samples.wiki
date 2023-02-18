@@ -7,7 +7,7 @@ Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so
 
 # Supported backend in Maui
 - iOS backend use Metal(bug)/OpenGLES(bug)/Vulkan, **Vulkan is better**
-- Maccatalyst backend ,
+- Maccatalyst backend (Todo),
 - Android backend use Vulkan/OpenGLES, 
 - Windows use D3D11.
 
