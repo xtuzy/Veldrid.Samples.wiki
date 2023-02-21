@@ -1,9 +1,7 @@
 # Reference nuget
 ## Necessary nuget
-I advice you reference my [Veldrid.Maui.Controls latest](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference :
-- [Veldrid 4.9.0-beta4](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid) ([Source Code](https://github.com/xtuzy/veldrid.maui/tree/maui))(Official is 4.9.0-beta2)
-- [NativeLibraryLoader 1.0.13](https://github.com/xtuzy/nativelibraryloader/pkgs/nuget/NativeLibraryLoader) ([Source Code](https://github.com/xtuzy/nativelibraryloader/tree/maui))(Official is 1.0.12)
-- [Veldrid.Utilities 4.9.0-beta3](https://github.com/xtuzy/veldrid.maui/pkgs/nuget/Veldrid.Utilities)(Official is 4.9.0-beta2)
+I advice you reference my [Veldrid.Maui.Controls latest](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference, see 
+[PackageReferences](https://github.com/xtuzy/Veldrid.Samples/blob/b83e0f3366fd795c1e4dce1eb5b37f44ac7237d8/Veldrid.Maui.Samples/Veldrid.Maui.Controls/Veldrid.Maui.Controls.csproj#L37). If you wan use Vulkan in iOS and Maccatalyst, you must install [Veldrid.VK.MauiNativeAsset](https://www.nuget.org/packages/Veldrid.VK.MauiNativeAsset/1.3.2311), it contain static library from MoltenVK.
 
 These packages at my Github Packages, so you need add source for install they in Command Line:
 ```
@@ -17,10 +15,6 @@ The detail of installing packages in Github Packages see [working-with-the-nuget
 - For convert shader, you can use [Veldrid.SPIRV 1.0.16](https://github.com/xtuzy/veldrid-spirv/pkgs/nuget/Veldrid.SPIRV)(Official is 1.0.15), but it is big (20m), maybe you need convert shader when build, not at runtime.
 
 - For use models, you can use [AssimpNet](https://www.nuget.org/packages/AssimpNet/4.1.0) for desktop, [AssimpNet.Mobile.Native.Android](https://www.nuget.org/packages/AssimpNet.Mobile.Native.Android) for android, [AssimpNet.Mobile.Native.iOS](https://www.nuget.org/packages/AssimpNet.Mobile.Native.iOS) for ios, but AssimpNet is big, maybe you need another library.
-
-- For use Vulkan backend in iOS, you need reference [Vk 1.0.30](https://github.com/users/xtuzy/packages/nuget/package/Vk) and [Veldrid.VK.iOSNativeAsset 1.3.235](https://github.com/users/xtuzy/packages/nuget/package/Veldrid.VK.iOSNativeAsset)
-
-- (i only publish these packages, need run app to verify) For use Vulkan backend in MacCatalyst, you need reference [Vk 1.0.31](https://github.com/users/xtuzy/packages/nuget/package/Vk) and [Veldrid.VK.MacCatalystNativeAsset 1.3.2311](https://github.com/users/xtuzy/packages/nuget/package/Veldrid.VK.MacCatalystNativeAsset)
 
 # How to use VeldridView 
 1. Add [`.UseVeldridView()`](https://github.com/xtuzy/Veldrid.Samples/blob/5bfb090d79844682d8750876ee6c5167f46dded7/MauiSample/Veldrid.Maui.Samples/MauiProgram.cs#L12) to your MauiProgram.cs
