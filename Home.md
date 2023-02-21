@@ -7,13 +7,12 @@ Veldrid use some same class and method wrap OpenGL, Metal, D3D11, and Vulkan, so
 
 # Supported backend in Maui
 - iOS backend use Metal(bug)/OpenGLES(bug)/Vulkan, **Vulkan is better**
-- Maccatalyst backend (need test Vulkan),
+- Maccatalyst backend use Vulkan,
 - Android backend use Vulkan/OpenGLES, 
 - Windows use D3D11.
 
  Notice: 
-- From [Samples Run Result](https://github.com/xtuzy/Veldrid.Samples/issues/1) to know which backend meets your needs.
-- samples not run on Maccatalyst, because samples use Veldrid.SPIRV and Assimp.Net, they not support Maccatalyst.
+- From [Samples Run Result](https://github.com/xtuzy/Veldrid.Samples/issues/1) to know which backend meets your needs. I advice you use Vulkan in Android, iOS, Maccatalyst.
 # Process Shader
 
 We know iOS's Metal use msl(Metal shading language), OpenGL use glsl, D3D11 use hlsl, Vulkan use spirv but it is unreadable. We want write shader only use one language, then convert it to others. We can find some solution:
