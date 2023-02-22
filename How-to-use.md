@@ -1,7 +1,7 @@
 # Reference nuget
 ## Necessary nuget
 I advice you reference my [Veldrid.Maui.Controls latest](https://github.com/xtuzy/Veldrid.Samples/pkgs/nuget/Veldrid.Maui.Controls) in your project, it contain librarys that you must reference, see 
-[PackageReferences](https://github.com/xtuzy/Veldrid.Samples/blob/b83e0f3366fd795c1e4dce1eb5b37f44ac7237d8/Veldrid.Maui.Samples/Veldrid.Maui.Controls/Veldrid.Maui.Controls.csproj#L37). If you wan use Vulkan in iOS and Maccatalyst, you must install [Veldrid.VK.MauiNativeAsset](https://www.nuget.org/packages/Veldrid.VK.MauiNativeAsset/1.3.2311), it contain static library from MoltenVK.
+[PackageReferences](https://github.com/xtuzy/Veldrid.Samples/blob/b83e0f3366fd795c1e4dce1eb5b37f44ac7237d8/Veldrid.Maui.Samples/Veldrid.Maui.Controls/Veldrid.Maui.Controls.csproj#L37). If you want use Vulkan in iOS and Maccatalyst, you must install [Veldrid.VK.MauiNativeAsset](https://www.nuget.org/packages/Veldrid.VK.MauiNativeAsset/1.3.2311), it contain static library from MoltenVK.
 
 These packages at my Github Packages, so you need add source for install they in Command Line:
 ```
