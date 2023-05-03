@@ -9,6 +9,8 @@ dotnet nuget add source --username USERNAME  --password GITHUB_TOKEN --store-pas
 ```
 The detail of installing packages in Github Packages see [working-with-the-nuget-registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#authenticating-with-github_token-in-github-actions).
 
+Or, you can download all nuget packages to your local folder, add this folder as your nuget source.
+
 **Note**: These packages have little change to fix bug for run Veldrid in Maui compare with [Official Veldrid](https://github.com/mellinoe/veldrid), but use same packages name as [Official Veldrid packages](https://www.nuget.org/packages/Veldrid/4.9.0-beta2#dependencies-body-tab), for cover Official Veldrid packages, my packages latest version number is bigger than Official Veldrid packages. **So, you must use latest Veldrid.Maui.Controls to make sure you are using the correct package.**
 
 ## Additional nuget
